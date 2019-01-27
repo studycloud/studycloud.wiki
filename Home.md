@@ -1,6 +1,9 @@
 Welcome to our wiki, where developer reference materials and documents are stored.
 
-# API Routes
+
+# Table of Contents
+
+## API Routes
 ### [Class Routes](https://github.com/aryam7/studycloud/wiki/Routes#classes)
 ### [Topic Routes](https://github.com/aryam7/studycloud/wiki/Routes#topics)
 ### [Resource Routes](https://github.com/aryam7/studycloud/wiki/Routes#resources)
