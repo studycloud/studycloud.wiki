@@ -1,3 +1,5 @@
+# Helpful PHP Commands
+The following commands can be run from inside `php artisan tinker`
 ### Viewing an ascii representation of the class tree
 ```
 App\Repositories\ClassRepository::asciiTree(<class_id>)
