@@ -222,3 +222,19 @@ where either `topics`, `class`, or both can be provided, and `class` cannot be 0
 }
 ```
 where either `topics`, `class`, or both can be provided, and `class` is a boolean indicating whether this resource should be detached from its class (true detaches and false doesn't do anything). If a resource is not attached to a class, it is considered attached to the root class. Note that `topics` is disabled for MVP.
+
+# HTTP Status Codes
+
+### 200
+
+"ok" message: input was correct, code ran
+
+### 504
+
+### 302
+
+Url redirection
+
+### 403
+
+Forbidden, the input is not allowed
