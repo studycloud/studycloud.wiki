@@ -17,3 +17,4 @@ The following commands can be run from your terminal, navigated to the root of t
 ```
 php artisan migrate:fresh --seed
 ```
+Note that you can [control the parameters](https://github.com/aryam7/studycloud/wiki/Paths-to-Important-Code#to-change-the-seed-parameters-so-that-you-can-control-the-creation-of-fake-data) used to create our fake data, too.
