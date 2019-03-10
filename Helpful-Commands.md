@@ -10,3 +10,10 @@ where <class_id> is the ID of the class whose descendants and ancestors you'd li
 ```
 App\Repositories\ClassRepository::getLeafClasses()
 ```
+
+# Helpful Artisan Commands
+The following commands can be run from your terminal, navigated to the root of the `studycloud` directory.
+### Clearing and reseeding the database with fake data
+```
+php artisan migrate:fresh --seed
+```
