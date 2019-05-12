@@ -175,6 +175,7 @@ where `class_id` can be 0 if you want to attach the resource to the root.
 {
     "meta":{
         "name":"Resource 2",
+        "author_id":13,
         "author_name":"Larissa Ziemann",
         "author_type":"teacher",
         "use_name":"Notes"
