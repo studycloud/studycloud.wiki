@@ -229,6 +229,12 @@ where either `topics`, `class`, or both can be provided, and `class` cannot be 0
 ```
 where either `topics`, `class`, or both can be provided, and `class` is a boolean indicating whether this resource should be detached from its class (true detaches and false doesn't do anything). If a resource is not attached to a class, it is considered attached to the root class. Note that `topics` is disabled for MVP.
 
+# Search
+HTTP Verb | URI | Action | Route Name | Accessed via JS | Permissions
+--- | --- | --- | --- | --- | ---
+GET | `/search?q={query}` | show the search page and execute the query if it is specified | search.index | :x: | anyone
+GET | `/data/search?q={query}` | get the results of a search query as JSON | search.json | :heavy_check_mark: | anyone
+
 # HTTP Status Codes
 
 ### 200
