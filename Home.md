@@ -4,11 +4,13 @@ Welcome to our wiki, where developer reference materials and documents are store
 # Table of Contents
 
 ## API Routes
-### [Class Routes](https://github.com/aryam7/studycloud/wiki/Routes#classes)
-### [Topic Routes](https://github.com/aryam7/studycloud/wiki/Routes#topics)
-### [Resource Routes](https://github.com/aryam7/studycloud/wiki/Routes#resources)
+### [Class Routes](../Routes#classes)
+### [Topic Routes](../Routes#topics)
+### [Resource Routes](../Routes#resources)
+### [Resource Use Routes](../Routes#resource-uses)
+### [Search Routes](../Routes#search)
 
 ## Other Pages
-### [Helpful Commands](https://github.com/aryam7/studycloud/wiki/Helpful-Commands)
-### [Paths to Important Code](https://github.com/aryam7/studycloud/wiki/Paths-to-Important-Code)
-### [AJAX CRUD Conventions](https://github.com/aryam7/studycloud/wiki/AJAX-CRUD)
+### [Helpful Commands](../Helpful-Commands)
+### [Paths to Important Code](../Paths-to-Important-Code)
+### [AJAX CRUD Conventions](../AJAX-CRUD)
