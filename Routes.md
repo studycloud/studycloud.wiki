@@ -229,6 +229,40 @@ where either `topics`, `class`, or both can be provided, and `class` cannot be 0
 ```
 where either `topics`, `class`, or both can be provided, and `class` is a boolean indicating whether this resource should be detached from its class (true detaches and false doesn't do anything). If a resource is not attached to a class, it is considered attached to the root class. Note that `topics` is disabled for MVP.
 
+# Resource Uses
+HTTP Verb | URI | Action | Route Name | Accessed via JS | Permissions
+--- | --- | --- | --- | --- | ---
+GET | `/resource_uses` | get all resource uses as JSON | resource_uses.index | :heavy_check_mark: | anyone
+POST | `/resource_uses` | create a new resource use sent as JSON | resource_uses.store | :heavy_check_mark: | anyone signed in
+DELETE | `/resource_uses/{id}` | delete this resource_use | resource_uses.destroy | :heavy_check_mark: | organizer admins
+
+### Example JSON returned by `resource_uses.index`
+```
+{
+    data: [
+        {
+            "id":1,
+            "name":"Class Notes"
+        },
+        {
+            "id":2,
+            "name":"Reading Notes"
+        },
+        {
+            "id":3,
+            "name":"Flashcards"
+        }
+    ]
+}
+```
+
+### Example JSON sent to `resource_uses.store`
+```
+{
+    "name":"Class Notes"
+}
+```
+
 # Search
 HTTP Verb | URI | Action | Route Name | Accessed via JS | Permissions
 --- | --- | --- | --- | --- | ---
