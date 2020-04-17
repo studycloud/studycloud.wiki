@@ -18,3 +18,11 @@ The following commands can be run from your terminal, navigated to the root of t
 php artisan migrate:fresh --seed
 ```
 Note that you can [control the parameters](https://github.com/aryam7/studycloud/wiki/Paths-to-Important-Code#to-change-the-seed-parameters-so-that-you-can-control-the-creation-of-fake-data) used to create our fake data, too.
+In some cases, it might also be a good idea to clear the cache after migrating and seeding:
+```
+php artisan cache:clear
+```
+### After an update to our Laravel Dependencies
+```
+composer install
+```
