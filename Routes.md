@@ -10,7 +10,7 @@ GET | `/data/class?id={id}` | get the JSON representation of this class | classe
 PATCH (or PUT) | `/classes/{id}` | alter a current class to match the attributes sent as JSON | classes.update | :heavy_check_mark: | anyone signed in
 DELETE | `/classes/{id}` | request that this class be deleted | classes.destroy | :heavy_check_mark: | anyone signed in
 PATCH | `/classes/attach/{id}` | alter either the parent or children of this class. `id` can be 0 for the root class | classes.attach | :heavy_check_mark: | anyone signed in
-GET | `/data/class_tree?id={id}&levels_up={num_levels_up}&levels_down={num_levels_down}` | get the ancestors or descendants of a class as JSON | tree.class | :heavy_check_mark: | anyone
+GET | `/data/class_tree?id={id}&levels_up={num_levels_up}&levels_down={num_levels_down}&ancestor_resources={false}` | get the ancestors or descendants of a class as JSON | tree.class | :heavy_check_mark: | anyone
 
 ### Example JSON sent to `classes.store`
 ```
@@ -114,7 +114,7 @@ GET | `/topics/{id}` | show this topic in the tree | topics.show | :x: | anyone
 GET | `/data/topic?id={id}` | get the JSON representation of this topic | topics.json | :heavy_check_mark: | anyone
 PATCH (or PUT) | `/topics/{id}` | alter a current topic to match the attributes sent as JSON | topics.update | :heavy_check_mark: | anyone signed in
 DELETE | `/topics/{id}` | request that this topic be deleted | topics.destroy | :heavy_check_mark: | anyone signed in
-GET | `/data/topic_tree?id={id}&levels_up={num_levels_up}&levels_down={num_levels_down}` | get the topic tree as JSON | n/a | :heavy_check_mark: | anyone
+GET | `/data/topic_tree?id={id}&levels_up={num_levels_up}&levels_down={num_levels_down}&ancestor_resources={false}` | get the topic tree as JSON | n/a | :heavy_check_mark: | anyone
 
 ### Example JSON sent to `topics.store`
 ```
