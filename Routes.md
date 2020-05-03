@@ -234,8 +234,8 @@ HTTP Verb | URI | Action | Route Name | Accessed via JS | Permissions
 --- | --- | --- | --- | --- | ---
 GET | `/resource_uses` | get all resource uses as JSON | resource_uses.index | :heavy_check_mark: | anyone
 POST | `/resource_uses` | create a new resource use sent as JSON | resource_uses.store | :heavy_check_mark: | anyone signed in
-DELETE | `/resource_uses/{id}` | delete this resource_use | resource_uses.destroy | :heavy_check_mark: | organizer admins
-
+PATCH | `/resource_uses/{id}` | alter a current resource use to match the attributes sent as JSON | resource_uses.update | :heavy_check_mark: | the author of the resource use
+DELETE | `/resource_uses/{id}` | delete this resource_use | resource_uses.destroy | :heavy_check_mark: | the author of the resource use
 ### Example JSON returned by `resource_uses.index`
 ```
 {
@@ -260,6 +260,13 @@ DELETE | `/resource_uses/{id}` | delete this resource_use | resource_uses.destro
 ```
 {
     "name":"Class Notes"
+}
+```
+
+### Example JSON sent to `resource_uses.update`
+```
+{
+    "name":"New Resource Use Name"
 }
 ```
 
