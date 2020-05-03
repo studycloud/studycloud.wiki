@@ -26,3 +26,7 @@ php artisan cache:clear
 ```
 composer install
 ```
+### To view all of our routes
+```
+php artisan route:list
+```
