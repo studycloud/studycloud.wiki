@@ -1,3 +1,4 @@
+This page lists some of the routes available in the Study Cloud API. To see all of the routes, run `php artisan route:list`
 # Classes
 HTTP Verb | URI | Action | Route Name | Accessed via JS | Permissions
 --- | --- | --- | --- | --- | ---
